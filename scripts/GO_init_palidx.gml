@@ -5,7 +5,7 @@ palidx_def = argument[0];
 
 // permutation (0-5)
 if (argument_count>1) palidx_permut = argument[1];
-//else                  palidx_permut = 0;
+else                   palidx_permut = 0;
 
 switch(palidx_permut){
 case 1:{palidx_def=add_pi_permut(palidx_def,"WBRGYKMC",object_get_name(id)+" permut "+"WBRGYKMC"); break;} // hsm
