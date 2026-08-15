@@ -13012,6 +13012,16 @@
       <script>scripts\Input_GameTesting.gml</script>
       <script>scripts\gamepad_set_default.gml</script>
     </scripts>
+    <scripts name="Net">
+      <script>scripts\Net_Create.gml</script>
+      <script>scripts\Net_step.gml</script>
+      <script>scripts\Net_async.gml</script>
+      <script>scripts\Net_Game_End.gml</script>
+      <script>scripts\Net_host_start.gml</script>
+      <script>scripts\Net_join.gml</script>
+      <script>scripts\Net_send_msg.gml</script>
+      <script>scripts\Net_set_status.gml</script>
+    </scripts>
     <scripts name="sound">
       <scripts name="event">
         <script>scripts\Audio_Create.gml</script>
@@ -15404,6 +15414,7 @@
       <object>objects\Sound</object>
     </objects>
     <object>objects\Input</object>
+    <object>objects\Net</object>
     <object>objects\g</object>
     <object>objects\p</object>
     <object>objects\f</object>

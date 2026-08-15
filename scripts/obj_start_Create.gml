@@ -103,6 +103,7 @@ ds_map_destroy(_dm); _dm=undefined;
 
 // --------------------------------------------------------------------
 instance_create(0,0,Input);
+instance_create(0,0,Net);  // Net: co-op networking (host/join)
 instance_create(0,0,g);   // g: Game
 instance_create(0,0,p);   // p: Palette/Color
 instance_create(0,0,Audio);
