@@ -79,6 +79,12 @@ with(instance_create(_XL,_YT, _OBJECT))
     
     spawn_xl = _XL;
     spawn_yt = _YT;
+    // Defensive default: init_vars_draw_1a.gml normally defaults these to 0
+    // before GO_sprite_init() sets the real values, but some spawn paths
+    // (e.g. Torch via go_spawn_priorities.gml) skip whatever init step is
+    // supposed to run that default, leaving them unset here.
+    if (!variable_instance_exists(id,"sprite_index_xoff")) sprite_index_xoff = 0;
+    if (!variable_instance_exists(id,"sprite_index_yoff")) sprite_index_yoff = 0;
     set_xy(id, spawn_xl+sprite_index_xoff, spawn_yt+sprite_index_yoff);
     
     
