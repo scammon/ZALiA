@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GameObjectB_Draw();
+            <string>GameObjectB_Draw();&#13;
 </string>
           </argument>
         </arguments>

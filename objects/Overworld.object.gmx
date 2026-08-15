@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Overworld_Create();
+            <string>Overworld_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,10 +48,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Overworld_Room_Start();
-
-
-
+            <string>Overworld_Room_Start();&#13;
+&#13;
+&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -74,7 +74,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Overworld_Game_End();
+            <string>Overworld_Game_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -97,7 +97,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Overworld_Draw();
+            <string>Overworld_Draw();&#13;
 </string>
           </argument>
         </arguments>

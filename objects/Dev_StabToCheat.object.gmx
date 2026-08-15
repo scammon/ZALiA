@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_StabToCheat_Create();
+            <string>Dev_StabToCheat_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_StabToCheat_Step();
+            <string>Dev_StabToCheat_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_StabToCheat_Room_End();
+            <string>Dev_StabToCheat_Room_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -94,7 +94,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_StabToCheat_Room_Start();
+            <string>Dev_StabToCheat_Room_Start();&#13;
 </string>
           </argument>
         </arguments>
@@ -117,7 +117,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_StabToCheat_end();
+            <string>Dev_StabToCheat_end();&#13;
 </string>
           </argument>
         </arguments>
@@ -140,7 +140,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_StabToCheat_Draw();
+            <string>Dev_StabToCheat_Draw();&#13;
 </string>
           </argument>
         </arguments>

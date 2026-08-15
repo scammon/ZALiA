@@ -25,9 +25,9 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>
-// initScr = init_RockGeru;
-
+            <string>&#13;
+// initScr = init_RockGeru;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

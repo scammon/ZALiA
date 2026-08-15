@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GraphicsEffectsEditor_Create();
+            <string>GraphicsEffectsEditor_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GraphicsEffectsEditor_Step();
+            <string>GraphicsEffectsEditor_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GraphicsEffectsEditor_Game_End();
+            <string>GraphicsEffectsEditor_Game_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -94,7 +94,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GraphicsEffectsEditor_Draw_GUI();
+            <string>GraphicsEffectsEditor_Draw_GUI();&#13;
 </string>
           </argument>
         </arguments>

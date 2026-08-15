@@ -25,9 +25,9 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $1F, $23
-// event_inherited();
-// initScr = init_Stalfos;
+            <string>/// eID = $1F, $23&#13;
+// event_inherited();&#13;
+// initScr = init_Stalfos;&#13;
 </string>
           </argument>
         </arguments>

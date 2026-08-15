@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>ContinueSaveScreen_init();
+            <string>ContinueSaveScreen_init();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>ContinueSaveScreen_step();
+            <string>ContinueSaveScreen_step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>ContinueSaveScreen_Room_End();
+            <string>ContinueSaveScreen_Room_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -94,7 +94,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>ContinueSaveScreen_draw();
+            <string>ContinueSaveScreen_draw();&#13;
 </string>
           </argument>
         </arguments>

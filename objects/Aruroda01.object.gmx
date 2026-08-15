@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $19
-
-// initScr = init_Aruroda;
-
+            <string>/// eID = $19&#13;
+&#13;
+// initScr = init_Aruroda;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

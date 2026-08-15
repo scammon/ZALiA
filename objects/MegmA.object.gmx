@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $1F
-
-// initScr = init_Megmat;
-
+            <string>/// eID = $1F&#13;
+&#13;
+// initScr = init_Megmat;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

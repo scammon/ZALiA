@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_RmWarper_Create();
+            <string>Dev_RmWarper_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_RmWarper_Step();
+            <string>Dev_RmWarper_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_RmWarper_Room_Start();
+            <string>Dev_RmWarper_Room_Start();&#13;
 </string>
           </argument>
         </arguments>
@@ -94,7 +94,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_RmWarper_Game_End();
+            <string>Dev_RmWarper_Game_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -117,7 +117,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Dev_RmWarper_Draw();
+            <string>Dev_RmWarper_Draw();&#13;
 </string>
           </argument>
         </arguments>

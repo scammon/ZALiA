@@ -25,18 +25,18 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>depth = DEPTH_SURFACE + 1;
-
-// The value that will display
-displayVal = 0;
-
-DISPLAY_DUR = ROOM_SPEED_BASE * 4;
-timer = DISPLAY_DUR;
-
-X_OFF = 0;
-Y_OFF = 24;
-TEXT_X_OFF = 4;
-TEXT_Y_OFF = 2;
+            <string>depth = DEPTH_SURFACE + 1;&#13;
+&#13;
+// The value that will display&#13;
+displayVal = 0;&#13;
+&#13;
+DISPLAY_DUR = ROOM_SPEED_BASE * 4;&#13;
+timer = DISPLAY_DUR;&#13;
+&#13;
+X_OFF = 0;&#13;
+Y_OFF = 24;&#13;
+TEXT_X_OFF = 4;&#13;
+TEXT_Y_OFF = 2;&#13;
 </string>
           </argument>
         </arguments>
@@ -59,8 +59,8 @@ TEXT_Y_OFF = 2;
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>if (timer) timer--;
-else instance_destroy();
+            <string>if (timer) timer--;&#13;
+else instance_destroy();&#13;
 </string>
           </argument>
         </arguments>
@@ -83,17 +83,17 @@ else instance_destroy();
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>var _x, _y, _width, _height, _str, _gmFix;
-_str = string(displayVal);
-_gmFix = 1;
-_width = (8 * string_length(_str)) + (TEXT_X_OFF * 2) - _gmFix;
-_height = 8 + (TEXT_Y_OFF * 2) - _gmFix;
-_x = view_xview[0] + view_wview[0] - _width - X_OFF;
-_y = view_yview[0] + Y_OFF;
-
-draw_set_colour(c_black);
-draw_rectangle(_x, _y, _x + _width, _y + _height, false);
-draw_text_(_x + TEXT_X_OFF, _y + TEXT_Y_OFF, _str);
+            <string>var _x, _y, _width, _height, _str, _gmFix;&#13;
+_str = string(displayVal);&#13;
+_gmFix = 1;&#13;
+_width = (8 * string_length(_str)) + (TEXT_X_OFF * 2) - _gmFix;&#13;
+_height = 8 + (TEXT_Y_OFF * 2) - _gmFix;&#13;
+_x = view_xview[0] + view_wview[0] - _width - X_OFF;&#13;
+_y = view_yview[0] + Y_OFF;&#13;
+&#13;
+draw_set_colour(c_black);&#13;
+draw_rectangle(_x, _y, _x + _width, _y + _height, false);&#13;
+draw_text_(_x + TEXT_X_OFF, _y + TEXT_Y_OFF, _str);&#13;
 </string>
           </argument>
         </arguments>

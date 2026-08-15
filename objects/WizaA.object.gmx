@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $1D
-// event_inherited();
-// initScr = init_Wizard;
-
+            <string>/// eID = $1D&#13;
+// event_inherited();&#13;
+// initScr = init_Wizard;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

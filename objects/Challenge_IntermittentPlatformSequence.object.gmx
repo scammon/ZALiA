@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Challenge_IntermittentPlatformSequence_draw();
+            <string>Challenge_IntermittentPlatformSequence_draw();&#13;
 </string>
           </argument>
         </arguments>

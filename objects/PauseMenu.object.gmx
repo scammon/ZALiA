@@ -25,8 +25,8 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>event_inherited();
-PauseMenu_Create();
+            <string>event_inherited();&#13;
+PauseMenu_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -49,7 +49,7 @@ PauseMenu_Create();
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>PauseMenu_GameEnd();
+            <string>PauseMenu_GameEnd();&#13;
 </string>
           </argument>
         </arguments>
@@ -72,7 +72,7 @@ PauseMenu_Create();
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>PauseMenu_Draw();
+            <string>PauseMenu_Draw();&#13;
 </string>
           </argument>
         </arguments>

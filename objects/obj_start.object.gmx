@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>obj_start_Create();
+            <string>obj_start_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>obj_start_Step();
+            <string>obj_start_Step();&#13;
 </string>
           </argument>
         </arguments>

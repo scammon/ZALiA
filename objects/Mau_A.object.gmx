@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $1C
-
-// initScr = init_Mau;
-
+            <string>/// eID = $1C&#13;
+&#13;
+// initScr = init_Mau;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

@@ -25,20 +25,20 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>//sdm("GameObject_Destroy_1. "+object_get_name(object_index));
-
-GO_instance_end();
-
-
-if (variable_instance_exists(id,"scr_destroy") 
-&amp;&amp; !is_undefined(                scr_destroy) 
-&amp;&amp;  script_exists(               scr_destroy) )
-{   script_execute(              scr_destroy);  }
-
-
-
-
-
+            <string>//sdm("GameObject_Destroy_1. "+object_get_name(object_index));&#13;
+&#13;
+GO_instance_end();&#13;
+&#13;
+&#13;
+if (variable_instance_exists(id,"scr_destroy") &#13;
+&amp;&amp; !is_undefined(                scr_destroy) &#13;
+&amp;&amp;  script_exists(               scr_destroy) )&#13;
+{   script_execute(              scr_destroy);  }&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -61,19 +61,19 @@ if (variable_instance_exists(id,"scr_destroy")
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>//sdm("GameObject_Room End_1. "+object_get_name(object_index));
-
-if(!persistent) GO_instance_end();
-
-
-if (variable_instance_exists(id,"scr_room_end") 
-&amp;&amp; !is_undefined(                scr_room_end) 
-&amp;&amp;  script_exists(               scr_room_end) )
-{   script_execute(              scr_room_end);  }
-
-
-
-
+            <string>//sdm("GameObject_Room End_1. "+object_get_name(object_index));&#13;
+&#13;
+if(!persistent) GO_instance_end();&#13;
+&#13;
+&#13;
+if (variable_instance_exists(id,"scr_room_end") &#13;
+&amp;&amp; !is_undefined(                scr_room_end) &#13;
+&amp;&amp;  script_exists(               scr_room_end) )&#13;
+{   script_execute(              scr_room_end);  }&#13;
+&#13;
+&#13;
+&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -96,13 +96,13 @@ if (variable_instance_exists(id,"scr_room_end")
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>//sdm("GameObject_Game End_1. "+object_get_name(object_index));
-
-GO_instance_end();
-
-
-
-
+            <string>//sdm("GameObject_Game End_1. "+object_get_name(object_index));&#13;
+&#13;
+GO_instance_end();&#13;
+&#13;
+&#13;
+&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -125,7 +125,7 @@ GO_instance_end();
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GameObject_draw(state);
+            <string>GameObject_draw(state);&#13;
 </string>
           </argument>
         </arguments>

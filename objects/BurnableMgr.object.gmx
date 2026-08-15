@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>BurnableMgr_Create();
+            <string>BurnableMgr_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>BurnableMgr_Room_Start();
+            <string>BurnableMgr_Room_Start();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>BurnableMgr_Game_End();
+            <string>BurnableMgr_Game_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -94,7 +94,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>BurnableMgr_Draw();
+            <string>BurnableMgr_Draw();&#13;
 </string>
           </argument>
         </arguments>

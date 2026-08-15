@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $19, $1A, $1B
-
-// initScr = init_Goriya;
-
+            <string>/// eID = $19, $1A, $1B&#13;
+&#13;
+// initScr = init_Goriya;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

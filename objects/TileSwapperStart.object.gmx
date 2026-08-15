@@ -25,12 +25,12 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///I AM NECESSARY FOR TILE PALETTE SWAPPING
-/*
-This object and its brother, obj_tile_swapper_end should be in your project
-if you want to enable palette swapping on tiles.  Please Include them in your 
-project.
-*/
+            <string>///I AM NECESSARY FOR TILE PALETTE SWAPPING&#13;
+/*&#13;
+This object and its brother, obj_tile_swapper_end should be in your project&#13;
+if you want to enable palette swapping on tiles.  Please Include them in your &#13;
+project.&#13;
+*/&#13;
 </string>
           </argument>
         </arguments>
@@ -53,9 +53,9 @@ project.
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///Clean up
-if(!active) instance_destroy();
-else        active = false;
+            <string>///Clean up&#13;
+if(!active) instance_destroy();&#13;
+else        active = false;&#13;
 </string>
           </argument>
         </arguments>
@@ -78,8 +78,8 @@ else        active = false;
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///Enable Palette Swapping
-pal_swap_set(pal_sprite, pal_index);
+            <string>///Enable Palette Swapping&#13;
+pal_swap_set(pal_sprite, pal_index);&#13;
 </string>
           </argument>
         </arguments>

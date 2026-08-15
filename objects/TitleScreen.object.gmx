@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>TitleScreen_Create();
+            <string>TitleScreen_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>TitleScreen_Room_End();
+            <string>TitleScreen_Room_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>TitleScreen_Draw();
+            <string>TitleScreen_Draw();&#13;
 </string>
           </argument>
         </arguments>

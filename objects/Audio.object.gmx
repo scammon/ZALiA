@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Audio_Create();
+            <string>Audio_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Audio_Room_Start();
+            <string>Audio_Room_Start();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Audio_Game_End();
+            <string>Audio_Game_End();&#13;
 </string>
           </argument>
         </arguments>

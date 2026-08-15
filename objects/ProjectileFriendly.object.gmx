@@ -25,9 +25,9 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>
-PCProj_init();
-
+            <string>&#13;
+PCProj_init();&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -50,9 +50,9 @@ PCProj_init();
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>
-PCProj_draw();
-
+            <string>&#13;
+PCProj_draw();&#13;
+&#13;
 </string>
           </argument>
         </arguments>

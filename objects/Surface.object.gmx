@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Surface_Create();
+            <string>Surface_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Surface_Step();
+            <string>Surface_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Surface_Game_End();
+            <string>Surface_Game_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -94,7 +94,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Surface_Draw_GUI_End();
+            <string>Surface_Draw_GUI_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -117,7 +117,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Surface_Draw_GUI_Begin();
+            <string>Surface_Draw_GUI_Begin();&#13;
 </string>
           </argument>
         </arguments>
@@ -140,8 +140,8 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Surface_Draw_End();
-
+            <string>Surface_Draw_End();&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -164,11 +164,11 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// For some this event needs to be called, even if it's blank
-/// Screen will be solid white otherwise
-
-
-
+            <string>/// For some this event needs to be called, even if it's blank&#13;
+/// Screen will be solid white otherwise&#13;
+&#13;
+&#13;
+&#13;
 </string>
           </argument>
         </arguments>

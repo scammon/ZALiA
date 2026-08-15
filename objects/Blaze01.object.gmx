@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $10
-
-// initScr = init_Blaze;
-
+            <string>/// eID = $10&#13;
+&#13;
+// initScr = init_Blaze;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

@@ -25,46 +25,46 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>depth = -1000;
-
-FRAME_COUNTER_MAX = 48;
-frameCounter = -1;
-
-useC1 = true;
-useC2 = false;
-useC3 = false;
-
-COL1 = c_red;
-COL2 = c_lime;
-COL3 = c_blue;
-
-C_RAD1 = 2;
-C_RAD2 = 4;
-C_RAD3 = 8;
-
-c_rads[2] = C_RAD3;
-c_rads[1] = C_RAD2;
-c_rads[0] = C_RAD1;
-
-// modulus values to calculate delay
-// will be calculated with the g.timer1
-// which restarts every 48 frames
-MOD2    = 2;    // blink every 2nd frame
-MOD4    = 4;    // blink every 4th frame
-MOD6    = 6;    // blink every 6th frame
-MOD8    = 8;    // blink every 8th frame
-MOD12   = 12;   // blink every 12th frame
-MOD16   = 16;   // blink every 16th frame
-
-PADY = 4;
-PADX = 8;
-SPACING = C_RAD3 * 2 + PADX;
-YOFF = g.VIEW_H - C_RAD3 - PADY;
-XOFF_C1 = (g.VIEW_W &gt;&gt;1) - SPACING;
-XOFF_C2 =  g.VIEW_W &gt;&gt;1;
-XOFF_C3 = (g.VIEW_W &gt;&gt;1) + SPACING;
-
-
+            <string>depth = -1000;&#13;
+&#13;
+FRAME_COUNTER_MAX = 48;&#13;
+frameCounter = -1;&#13;
+&#13;
+useC1 = true;&#13;
+useC2 = false;&#13;
+useC3 = false;&#13;
+&#13;
+COL1 = c_red;&#13;
+COL2 = c_lime;&#13;
+COL3 = c_blue;&#13;
+&#13;
+C_RAD1 = 2;&#13;
+C_RAD2 = 4;&#13;
+C_RAD3 = 8;&#13;
+&#13;
+c_rads[2] = C_RAD3;&#13;
+c_rads[1] = C_RAD2;&#13;
+c_rads[0] = C_RAD1;&#13;
+&#13;
+// modulus values to calculate delay&#13;
+// will be calculated with the g.timer1&#13;
+// which restarts every 48 frames&#13;
+MOD2    = 2;    // blink every 2nd frame&#13;
+MOD4    = 4;    // blink every 4th frame&#13;
+MOD6    = 6;    // blink every 6th frame&#13;
+MOD8    = 8;    // blink every 8th frame&#13;
+MOD12   = 12;   // blink every 12th frame&#13;
+MOD16   = 16;   // blink every 16th frame&#13;
+&#13;
+PADY = 4;&#13;
+PADX = 8;&#13;
+SPACING = C_RAD3 * 2 + PADX;&#13;
+YOFF = g.VIEW_H - C_RAD3 - PADY;&#13;
+XOFF_C1 = (g.VIEW_W &gt;&gt;1) - SPACING;&#13;
+XOFF_C2 =  g.VIEW_W &gt;&gt;1;&#13;
+XOFF_C3 = (g.VIEW_W &gt;&gt;1) + SPACING;&#13;
+&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -87,42 +87,42 @@ XOFF_C3 = (g.VIEW_W &gt;&gt;1) + SPACING;
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>
-if (g.can_use_FrameIndicator)
-{
-    var _x = view_xview[0];
-    
-    if (useC1 &amp;&amp; !(g.counter0 &amp; 1)) // blink every 2nd frame
-    { draw_circle_colour( _x + XOFF_C1, YOFF, C_RAD3, COL1, COL1, false); }
-    
-    if (useC2 &amp;&amp; !(g.counter0 &amp; 3)) // blink every 4th frame
-    { draw_circle_colour( _x + XOFF_C2, YOFF, C_RAD3, COL2, COL2, false); }
-    
-    if (useC3 &amp;&amp; !(g.counter0 &amp; 7)) // blink every 8th frame
-    { draw_circle_colour( _x + XOFF_C3, YOFF, C_RAD3, COL3, COL3, false); }
-}
-
-
-
-/*
-frameCounter++;
-if (frameCounter == FRAME_COUNTER_MAX) frameCounter = 0;
-
-if (g.can_use_FrameIndicator)
-{
-    if (useC1 &amp;&amp; frameCounter mod MOD2 == 0)
-        draw_circle_colour( view_xview[0] + XOFF_C1, YOFF, 
-                            C_RAD3, COL1, COL1, false);
-    
-    if (useC2 &amp;&amp; frameCounter mod MOD4 == 0)
-        draw_circle_colour( view_xview[0] + XOFF_C2, YOFF, 
-                            C_RAD3, COL2, COL2, false);
-    
-    if (useC3 &amp;&amp; frameCounter mod MOD8 == 0)
-        draw_circle_colour( view_xview[0] + XOFF_C3, YOFF, 
-                            C_RAD3, COL3, COL3, false);
-}
-*/
+            <string>&#13;
+if (g.can_use_FrameIndicator)&#13;
+{&#13;
+    var _x = view_xview[0];&#13;
+    &#13;
+    if (useC1 &amp;&amp; !(g.counter0 &amp; 1)) // blink every 2nd frame&#13;
+    { draw_circle_colour( _x + XOFF_C1, YOFF, C_RAD3, COL1, COL1, false); }&#13;
+    &#13;
+    if (useC2 &amp;&amp; !(g.counter0 &amp; 3)) // blink every 4th frame&#13;
+    { draw_circle_colour( _x + XOFF_C2, YOFF, C_RAD3, COL2, COL2, false); }&#13;
+    &#13;
+    if (useC3 &amp;&amp; !(g.counter0 &amp; 7)) // blink every 8th frame&#13;
+    { draw_circle_colour( _x + XOFF_C3, YOFF, C_RAD3, COL3, COL3, false); }&#13;
+}&#13;
+&#13;
+&#13;
+&#13;
+/*&#13;
+frameCounter++;&#13;
+if (frameCounter == FRAME_COUNTER_MAX) frameCounter = 0;&#13;
+&#13;
+if (g.can_use_FrameIndicator)&#13;
+{&#13;
+    if (useC1 &amp;&amp; frameCounter mod MOD2 == 0)&#13;
+        draw_circle_colour( view_xview[0] + XOFF_C1, YOFF, &#13;
+                            C_RAD3, COL1, COL1, false);&#13;
+    &#13;
+    if (useC2 &amp;&amp; frameCounter mod MOD4 == 0)&#13;
+        draw_circle_colour( view_xview[0] + XOFF_C2, YOFF, &#13;
+                            C_RAD3, COL2, COL2, false);&#13;
+    &#13;
+    if (useC3 &amp;&amp; frameCounter mod MOD8 == 0)&#13;
+        draw_circle_colour( view_xview[0] + XOFF_C3, YOFF, &#13;
+                            C_RAD3, COL3, COL3, false);&#13;
+}&#13;
+*/&#13;
 </string>
           </argument>
         </arguments>

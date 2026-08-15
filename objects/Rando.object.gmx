@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Rando_Create();
+            <string>Rando_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Rando_Destroy();
+            <string>Rando_Destroy();&#13;
 </string>
           </argument>
         </arguments>

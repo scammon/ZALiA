@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $1D
-
-// initScr = init_Fokkeru;
-
+            <string>/// eID = $1D&#13;
+&#13;
+// initScr = init_Fokkeru;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>RandoDebug01_Create();
+            <string>RandoDebug01_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>RandoDebug01_Step();
+            <string>RandoDebug01_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>RandoDebug01_Room_End();
+            <string>RandoDebug01_Room_End();&#13;
 </string>
           </argument>
         </arguments>

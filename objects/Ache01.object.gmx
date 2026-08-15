@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID $07 Blue, $03 Purple, $0A Acheman
-
-// initScr = init_Ache;
-
+            <string>/// eID $07 Blue, $03 Purple, $0A Acheman&#13;
+&#13;
+// initScr = init_Ache;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

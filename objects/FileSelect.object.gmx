@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>FileSelect_Create();
+            <string>FileSelect_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -70,7 +70,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>FileSelect_Step();
+            <string>FileSelect_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -93,11 +93,11 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>if(!persistent)
-{
-    show_debug_message("FileSelect_Room_End_1()");
-    FileSelect_End();
-}
+            <string>if(!persistent)&#13;
+{&#13;
+    show_debug_message("FileSelect_Room_End_1()");&#13;
+    FileSelect_End();&#13;
+}&#13;
 </string>
           </argument>
         </arguments>
@@ -120,7 +120,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>FileSelect_Room_Start();
+            <string>FileSelect_Room_Start();&#13;
 </string>
           </argument>
         </arguments>
@@ -143,11 +143,11 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>if (persistent)
-{
-    show_debug_message("FileSelect_Game_End_1()");
-    FileSelect_End();
-}
+            <string>if (persistent)&#13;
+{&#13;
+    show_debug_message("FileSelect_Game_End_1()");&#13;
+    FileSelect_End();&#13;
+}&#13;
 </string>
           </argument>
         </arguments>
@@ -170,7 +170,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>FileSelect_Draw();
+            <string>FileSelect_Draw();&#13;
 </string>
           </argument>
         </arguments>

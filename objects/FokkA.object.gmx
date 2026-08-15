@@ -25,9 +25,9 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>
-// initScr = init_Fokka;
-
+            <string>&#13;
+// initScr = init_Fokka;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

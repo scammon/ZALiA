@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $06, $0E, $14, $15, $17
-
-// initScr = init_Bubble;
-
+            <string>/// eID = $06, $0E, $14, $15, $17&#13;
+&#13;
+// initScr = init_Bubble;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

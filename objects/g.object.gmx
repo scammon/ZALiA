@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>g_Create();
+            <string>g_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>g_Step();
+            <string>g_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>g_Room_End();
+            <string>g_Room_End();&#13;
 </string>
           </argument>
         </arguments>
@@ -94,7 +94,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>g_Room_Start();
+            <string>g_Room_Start();&#13;
 </string>
           </argument>
         </arguments>
@@ -117,9 +117,9 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>
-g_Game_End();
-
+            <string>&#13;
+g_Game_End();&#13;
+&#13;
 </string>
           </argument>
         </arguments>
@@ -142,7 +142,7 @@ g_Game_End();
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>g_Draw();
+            <string>g_Draw();&#13;
 </string>
           </argument>
         </arguments>

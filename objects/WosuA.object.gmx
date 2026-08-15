@@ -25,9 +25,9 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $0C
-// event_inherited();
-// initScr = init_Wosu;
+            <string>/// eID = $0C&#13;
+// event_inherited();&#13;
+// initScr = init_Wosu;&#13;
 </string>
           </argument>
         </arguments>

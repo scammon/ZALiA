@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>NextLifeScreen_Create();
+            <string>NextLifeScreen_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>NextLifeScreen_Step();
+            <string>NextLifeScreen_Step();&#13;
 </string>
           </argument>
         </arguments>
@@ -71,7 +71,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>NextLifeScreen_Draw();
+            <string>NextLifeScreen_Draw();&#13;
 </string>
           </argument>
         </arguments>

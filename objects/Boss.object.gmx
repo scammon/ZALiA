@@ -25,11 +25,11 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>Boss_Draw();
-
-
-
-
+            <string>Boss_Draw();&#13;
+&#13;
+&#13;
+&#13;
+&#13;
 </string>
           </argument>
         </arguments>

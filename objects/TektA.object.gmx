@@ -25,10 +25,10 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>/// eID = $14
-// event_inherited();
-// initScr = init_Tektite;
-
+            <string>/// eID = $14&#13;
+// event_inherited();&#13;
+// initScr = init_Tektite;&#13;
+&#13;
 </string>
           </argument>
         </arguments>

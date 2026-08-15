@@ -25,7 +25,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GameObjectMgr_Create();
+            <string>GameObjectMgr_Create();&#13;
 </string>
           </argument>
         </arguments>
@@ -48,7 +48,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>GameObjectMgr_Game_End();
+            <string>GameObjectMgr_Game_End();&#13;
 </string>
           </argument>
         </arguments>
